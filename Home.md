@@ -1,0 +1,7 @@
+# githubwiki
+## Lab - Manage content in a GitHub wiki
+
+* Christian Isaac Sumergido
+* Jojie Delfin
+* Einre Paul Ledesma
+* Mark Christian Alba
